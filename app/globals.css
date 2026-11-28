@@ -199,17 +199,17 @@ section.s{padding:clamp(80px,11vw,140px) 0}
 .quote .hint{margin-bottom:18px}
 .btn-line.dark{color:var(--navy);border-color:var(--line);background:var(--paper)}
 .btn-line.dark:hover{border-color:var(--navy)}
+.details{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);display:grid;gap:14px;font-size:.92rem}
+.details dt{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-bottom:2px}
+[dir=rtl] .details dt{letter-spacing:0;font-size:.8rem}
+.details dd{font-weight:600}
+.details a:hover{text-decoration:underline;text-underline-offset:3px}
 .quote .alt{display:block;text-align:center;margin-top:12px;font-size:.85rem;color:var(--muted)}
 .quote .alt a{text-decoration:underline;text-underline-offset:3px}
-.info{display:grid;grid-template-columns:.8fr .7fr 1.5fr;gap:28px;margin-top:72px;padding-top:30px;border-top:1px solid rgba(255,255,255,.18);font-size:.95rem}
-.info a:hover{color:var(--gold)}
-.info small{display:block;opacity:.6;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:4px}
-[dir=rtl] .info a:hover{color:var(--gold)}
-.info small{letter-spacing:0;font-size:.8rem}
-@media(max-width:900px){.cgrid{grid-template-columns:1fr}.info{grid-template-columns:1fr;margin-top:48px}}
+[dir=rtl] @media(max-width:900px){.cgrid{grid-template-columns:1fr}}
 
 footer{background:#060d22;color:rgba(255,255,255,.62);padding:clamp(48px,7vw,80px) 0 28px;font-size:.92rem}
-.fgrid{display:grid;grid-template-columns:1.5fr .7fr 1.1fr;gap:clamp(32px,6vw,72px);padding-bottom:clamp(36px,5vw,56px)}
+.fgrid{display:grid;grid-template-columns:1.5fr .7fr;gap:clamp(32px,6vw,72px);padding-bottom:clamp(36px,5vw,56px)}
 .flock{display:flex;align-items:center;gap:14px;color:#fff}
 .flock img{width:60px;height:60px;flex:none}
 .flock b{display:block;font-family:var(--display);font-size:1.35rem;font-weight:700;letter-spacing:-.01em;line-height:1.1}
@@ -236,3 +236,4 @@ footer{background:#060d22;color:rgba(255,255,255,.62);padding:clamp(48px,7vw,80p
 @media(max-width:760px){.fab{display:grid}}
 @media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}
 }
+[dir=rtl] .details dd[dir=ltr]{text-align:right}

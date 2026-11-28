@@ -101,7 +101,6 @@ export const dict = {
     "i3v": "Flat 2, Building 2027, Road 1550, Block 815, Isa Town. P.O. Box 80547, Kingdom of Bahrain",
     "fTag": "Irrigation, landscaping and supplies across the Kingdom of Bahrain.",
     "fExplore": "Explore",
-    "fContact": "Contact",
     "foot": "© Amina Agriculture Est. · C.R. 66406-1",
     "fCred": "Photos &amp; footage"
   },
@@ -200,7 +199,6 @@ export const dict = {
     "i3v": "شقة 2، مبنى 2027، طريق 1550، مجمع 815، مدينة عيسى. ص.ب. 80547، مملكة البحرين",
     "fTag": "ري وتنسيق حدائق ومستلزمات زراعية في مملكة البحرين.",
     "fExplore": "استكشف",
-    "fContact": "تواصل",
     "foot": "© مؤسسة أمينة الزراعية · س.ت 66406-1",
     "fCred": "الصور والفيديو"
   }

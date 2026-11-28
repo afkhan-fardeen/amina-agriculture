@@ -22,12 +22,6 @@ export default function Footer() {
               <T k="nav3" as="a" href="#clients" />
               <T k="nav4" as="a" href="#contact" />
             </nav>
-            <div className="fcol">
-              <T k="fContact" as="h4" />
-              <T k="ctaWa" as="a" href="https://wa.me/97339197532?text=Hello%20Amina%20Agriculture%2C%20I%20would%20like%20a%20quotation." target="_blank" rel="noopener" />
-              <a href="tel:+97339197532" dir="ltr">+973 3919 7532</a>
-              <a href="mailto:aminaagriculture@yahoo.com">aminaagriculture@yahoo.com</a>
-            </div>
           </div>
           <div className="fbar">
             <T k="foot" as="span" />

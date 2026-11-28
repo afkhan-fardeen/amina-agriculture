@@ -18,12 +18,12 @@ export default function Contact() {
               <T k="ctaWa" as="a" className="btn btn-gold" href="https://wa.me/97339197532?text=Hello%20Amina%20Agriculture%2C%20I%20would%20like%20a%20quotation." target="_blank" rel="noopener" />
               <T k="ctaCall2" as="a" className="btn btn-line dark" href="tel:+97339197532" />
               <T k="ctaMail" as="a" className="btn btn-line dark" href="mailto:aminaagriculture@yahoo.com" />
+              <dl className="details">
+                <div><T k="i1" as="dt" /><T k="i1v" as="dd" /></div>
+                <div><T k="i2" as="dt" /><dd dir="ltr"><a href="tel:+97317760450">+973 1776 0450</a></dd></div>
+                <div><T k="i3" as="dt" /><T k="i3v" as="dd" /></div>
+              </dl>
             </div>
-          </div>
-          <div className="info">
-            <div><T k="i1" as="small" /><T k="i1v" as="b" /></div>
-            <div><T k="i2" as="small" /><b dir="ltr"><a href="tel:+97317760450">+973 1776 0450</a></b></div>
-            <div><T k="i3" as="small" /><T k="i3v" as="b" /></div>
           </div>
         </div>
       </section>
