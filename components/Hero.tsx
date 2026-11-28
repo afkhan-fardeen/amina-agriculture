@@ -6,7 +6,7 @@ export default function Hero() {
     <>
       <section className="hero" id="hero" aria-label="From sand to shade">
         <div className="stick" id="stick">
-          <picture><source media="(max-width:760px)" srcSet="/assets/hero-m.webp" /><img className="herobg" id="herobg" src="/assets/hero-d.webp" alt="Sunlight through shade trees over a green lawn" fetchPriority="high" decoding="async" /></picture>
+          <picture><source media="(max-width:760px)" srcSet="/assets/hero-m.webp" /><img className="herobg" id="herobg" src="/assets/hero-d.webp" alt="Modern house with a trimmed green lawn beside a tall hedge" fetchPriority="high" decoding="async" /></picture>
           <div className="shade"></div>
           <div className="chaps">
             <div className="chap c0"><div className="wrap"><div className="in">
