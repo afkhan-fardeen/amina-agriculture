@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="Amina Agriculture">
+  <defs>
+    <linearGradient id="lm-n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d2b86"/><stop offset="1" stop-color="#232170"/></linearGradient>
+    <linearGradient id="lm-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2cbd5c"/><stop offset="1" stop-color="#16a047"/></linearGradient>
+    <clipPath id="lm-d"><path d="M54 2 106 54 54 106 2 54Z"/></clipPath>
+  </defs>
+  <path d="M54 2 106 54 54 106 2 54Z" fill="url(#lm-n)"/>
+  <g clip-path="url(#lm-d)">
+    <path d="M11 82C12 48 32 22 54 11 76 22 96 48 97 82H89C88 52 72 31 54 21 36 31 20 52 19 82Z" fill="#2aa8ea"/>
+    <path d="M54 66 52 62C50 54 50 46 52 38 55 46 57 55 57 64Z" fill="#c4491a" opacity=".0"/>
+    <path d="M55 84C55.5 76 55 70 54 64" fill="none" stroke="#2c9a45" stroke-width="2" stroke-linecap="round"/>
+    <path d="M54 63 21 49C32 51 44 55 55 59Z" fill="#3b4fa8"/>
+    <path d="M54 65 28 54C38 56 47 59 56 63Z" fill="#2a8fc8" opacity=".9"/>
+    <path d="M56 64 66 82 57 68Z" fill="#2c9a45"/>
+    <path d="M54 61 47 44 52 50 54 39 57 56Z" fill="#e8741c"/>
+    <path d="M56 58 52 36 60 55Z" fill="#fbc62d"/>
+    <path d="M57 58 64 36 62 58Z" fill="#f6b61a"/>
+    <path d="M58 59 73 41 63 62Z" fill="#fbc62d"/>
+    <path d="M58 61 81 50 62 65Z" fill="#f6b61a"/>
+    <path d="M58 63 83 62 62 68Z" fill="#e8741c"/>
+    <path d="M54 66 52 56 58 62Z" fill="#c4491a"/>
+  </g>
+  <path d="M8 76H100V94H8Z" fill="url(#lm-g)" stroke="#fff" stroke-width="1.4"/>
+  <text x="54" y="90.6" text-anchor="middle" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="14.5" textLength="58" lengthAdjust="spacingAndGlyphs" fill="#fff">AAE</text>
+</svg>
