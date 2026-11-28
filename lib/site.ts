@@ -1,7 +1,7 @@
 // Single source of truth for SEO / local SEO details.
-// Set NEXT_PUBLIC_SITE_URL in Vercel to the live domain (e.g. https://www.example.com).
+// Set SITE_URL in Vercel to the live domain (e.g. https://www.example.com).
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ||
+  process.env.SITE_URL ||
   (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'http://localhost:3000')
 ).replace(/\/$/, '');
 
