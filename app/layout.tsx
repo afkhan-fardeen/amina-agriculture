@@ -1,11 +1,11 @@
 import type { Metadata, Viewport } from 'next';
-import { Libre_Franklin, Noto_Sans_Arabic, Source_Sans_3, Source_Serif_4 } from 'next/font/google';
+import { Libre_Franklin, Noto_Sans_Arabic, Source_Sans_3, Libre_Baskerville } from 'next/font/google';
 import LangProvider from '@/components/LangProvider';
 import './globals.css';
 
 const display = Libre_Franklin({ subsets: ['latin'], weight: ['600', '700', '800'], variable: '--f-display', display: 'swap' });
 const body = Source_Sans_3({ subsets: ['latin'], variable: '--f-body', display: 'swap' });
-const serif = Source_Serif_4({ subsets: ['latin'], weight: ['400', '500'], style: ['italic'], variable: '--f-serif', display: 'swap' });
+const serif = Libre_Baskerville({ subsets: ['latin'], weight: '400', style: 'italic', variable: '--f-serif', display: 'swap' });
 const arabic = Noto_Sans_Arabic({ subsets: ['arabic'], weight: ['400', '500', '600', '700'], variable: '--f-arabic', display: 'swap', preload: false });
 
 export const metadata: Metadata = {
