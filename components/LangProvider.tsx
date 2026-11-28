@@ -8,8 +8,8 @@ const LangContext = createContext<Ctx>({ lang: 'en', toggle: () => {} });
 export const useLang = () => useContext(LangContext);
 
 const TITLES: Record<Lang, string> = {
-  en: 'Amina Agriculture — Irrigation & Landscaping, Bahrain',
-  ar: 'أمينة الزراعية — ري وتنسيق حدائق في البحرين',
+  en: 'Amina Agriculture | Irrigation & Landscaping, Bahrain',
+  ar: 'أمينة الزراعية | ري وتنسيق حدائق في البحرين',
 };
 
 export default function LangProvider({ children }: { children: React.ReactNode }) {

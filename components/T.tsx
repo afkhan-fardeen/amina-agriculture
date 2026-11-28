@@ -12,6 +12,7 @@ type Props = HTMLAttributes<HTMLElement> & {
   rel?: string;
   dir?: string;
   scope?: string;
+  onClick?: React.MouseEventHandler<HTMLElement>;
   colSpan?: number;
 };
 

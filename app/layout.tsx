@@ -1,17 +1,17 @@
 import type { Metadata, Viewport } from 'next';
-import { Bricolage_Grotesque, IBM_Plex_Sans_Arabic, Instrument_Serif, Manrope } from 'next/font/google';
+import { Libre_Franklin, Noto_Sans_Arabic, Source_Sans_3, Source_Serif_4 } from 'next/font/google';
 import LangProvider from '@/components/LangProvider';
 import './globals.css';
 
-const display = Bricolage_Grotesque({ subsets: ['latin'], axes: ['opsz'], variable: '--f-display', display: 'swap' });
-const body = Manrope({ subsets: ['latin'], variable: '--f-body', display: 'swap' });
-const serif = Instrument_Serif({ subsets: ['latin'], weight: '400', style: 'italic', variable: '--f-serif', display: 'swap' });
-const arabic = IBM_Plex_Sans_Arabic({ subsets: ['arabic'], weight: ['400', '500', '600', '700'], variable: '--f-arabic', display: 'swap', preload: false });
+const display = Libre_Franklin({ subsets: ['latin'], weight: ['600', '700', '800'], variable: '--f-display', display: 'swap' });
+const body = Source_Sans_3({ subsets: ['latin'], variable: '--f-body', display: 'swap' });
+const serif = Source_Serif_4({ subsets: ['latin'], weight: ['400', '500'], style: ['italic'], variable: '--f-serif', display: 'swap' });
+const arabic = Noto_Sans_Arabic({ subsets: ['arabic'], weight: ['400', '500', '600', '700'], variable: '--f-arabic', display: 'swap', preload: false });
 
 export const metadata: Metadata = {
-  title: 'Amina Agriculture — Irrigation & Landscaping, Bahrain',
+  title: 'Amina Agriculture | Irrigation & Landscaping, Bahrain',
   description:
-    'Amina Agriculture Est. — automatic irrigation, landscaping and year-round maintenance for ministries, companies and homes across Bahrain.',
+    'Amina Agriculture Est. Automatic irrigation, landscaping and year round maintenance for ministries, companies and homes across Bahrain.',
   icons: { icon: '/assets/logo-mark.svg' },
 };
 
