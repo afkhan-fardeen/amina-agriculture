@@ -1,3 +1,4 @@
+import JsonLd from '@/components/JsonLd';
 import Behaviors from '@/components/Behaviors';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -14,6 +15,7 @@ import WhatsAppFab from '@/components/WhatsAppFab';
 export default function Page() {
   return (
     <>
+      <JsonLd />
       <Header />
       <main>
         <Hero />
